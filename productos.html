@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="description" content="Catálogo de productos — Íntima Secret Lencería. Encontrá conjuntos, corpiños, bombachas, bóxers y más.">
+  <title>Productos — Íntima Secret Lencería</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-page="catalog">
+
+  <div id="site-header"></div>
+
+  <div class="page-header page-header--catalog">
+    <div class="container">
+      <nav class="breadcrumb">
+        <a href="index.html">Inicio</a>
+        <span>/</span>
+        <span>Productos</span>
+      </nav>
+    </div>
+  </div>
+
+  <div class="container catalog-layout">
+    <!-- Filters Sidebar -->
+    <aside class="filters-sidebar" id="filters-sidebar">
+      <h3>
+        Filtros
+        <button class="filters-close" id="filters-close" aria-label="Cerrar filtros">&times;</button>
+      </h3>
+
+      <div class="filter-group">
+        <h4>Categoría</h4>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="checkbox" name="category" value="mujer"> Mujer
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="category" value="hombre"> Hombre
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="category" value="niños"> Niños
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="category" value="medias"> Medias
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h4>Tipo de producto</h4>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="checkbox" name="badge" value="oferta"> En oferta
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="badge" value="nuevo"> Novedades
+          </label>
+          <label class="filter-option">
+            <input type="checkbox" name="badge" value="destacado"> Destacados
+          </label>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <h4>Precio</h4>
+        <div class="filter-options">
+          <label class="filter-option">
+            <input type="radio" name="price" value="0-10000"> Hasta $10.000
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="price" value="10000-20000"> $10.000 — $20.000
+          </label>
+          <label class="filter-option">
+            <input type="radio" name="price" value="20000-999999"> Más de $20.000
+          </label>
+        </div>
+      </div>
+
+      <button class="btn btn-primary" style="width:100%;margin-top:8px" onclick="document.getElementById('filters-sidebar').classList.remove('open')">
+        Aplicar filtros
+      </button>
+    </aside>
+
+    <!-- Products -->
+    <main>
+      <div class="catalog-toolbar">
+        <div style="display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+          <button class="filter-toggle" id="filter-toggle">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="22 3 2 3 10 12.46 10 19 14 21 14 12.46 22 3"/></svg>
+            Filtros
+          </button>
+          <span class="catalog-count" id="product-count">8 productos</span>
+        </div>
+        <div class="catalog-sort">
+          <label for="sort-select" style="font-size:0.85rem;color:var(--color-text-muted)">Ordenar:</label>
+          <select id="sort-select">
+            <option value="featured">Destacados</option>
+            <option value="price-asc">Menor precio</option>
+            <option value="price-desc">Mayor precio</option>
+            <option value="name">Nombre A-Z</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="filter-tags" id="active-filters"></div>
+
+      <div class="products-grid-store" id="catalog-products"></div>
+
+      <div class="catalog-bottom-cta">
+        <p>¿Tenés dudas sobre talles, envíos o productos?</p>
+        <div class="catalog-bottom-cta-actions">
+          <a href="index.html#contacto" class="btn btn-primary btn-sm">Contactanos</a>
+          <a href="https://wa.me/5491153254399" target="_blank" rel="noopener" class="btn btn-outline btn-sm">Escribinos por WhatsApp</a>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <div id="site-contact"></div>
+  <div id="site-footer"></div>
+
+  <div class="presentation-badge">Propuesta de rediseño</div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
